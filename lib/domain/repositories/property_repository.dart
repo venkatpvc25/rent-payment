@@ -1,4 +1,4 @@
-import 'package:rental_payment/models.dart';
+import 'package:rental_payment/data/models/models.dart';
 
 abstract class PropertyRepository {
   Future<List<Property>> getProperties();

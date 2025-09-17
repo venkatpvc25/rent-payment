@@ -1,5 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:rental_payment/data/tenant_repository.dart';
+import 'package:rental_payment/domain/repositories/tenant_repository.dart';
 import 'event.dart';
 import 'state.dart';
 

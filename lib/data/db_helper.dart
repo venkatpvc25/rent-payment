@@ -343,7 +343,7 @@ class DBHelper {
 
     await db.insert('tenants', {
       'id': 't1',
-      'user_id': null,
+      'user_id': 'u1',
       'unit_id': 'unit1',
       'lease_start': DateTime.now()
           .subtract(Duration(days: 30))
@@ -353,7 +353,7 @@ class DBHelper {
     });
     await db.insert('tenants', {
       'id': 't2',
-      'user_id': null,
+      'user_id': 'u1',
       'unit_id': 'unit2',
       'lease_start': DateTime.now()
           .subtract(Duration(days: 60))

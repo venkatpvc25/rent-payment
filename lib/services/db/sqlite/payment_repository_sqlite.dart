@@ -1,7 +1,7 @@
 import 'package:rental_payment/data/db_helper.dart';
 import 'package:sqflite/sqflite.dart';
-import 'package:rental_payment/models.dart';
-import 'package:rental_payment/data/payment_repository.dart'; // abstract interface
+import 'package:rental_payment/data/models/models.dart';
+import 'package:rental_payment/domain/repositories/payment_repository.dart'; // abstract interface
 
 class PaymentRepositorySqlite implements PaymentRepository {
   late Database db;

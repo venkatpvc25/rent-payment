@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get_it/get_it.dart';
-import 'package:rental_payment/data/payment_repository.dart';
-import 'package:rental_payment/models.dart';
+import 'package:rental_payment/domain/repositories/payment_repository.dart';
+import 'package:rental_payment/data/models/models.dart';
 import 'package:rental_payment/screens/tenant/detail/bloc.dart';
 import 'package:rental_payment/screens/tenant/detail/event.dart';
 import 'package:rental_payment/screens/tenant/detail/state.dart';
-import 'package:rental_payment/services/mock_db.dart';
 
 class TenantDetailScreen extends StatelessWidget {
   final Tenant tenant;
@@ -16,7 +15,7 @@ class TenantDetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final GetIt getIt = GetIt.instance;
     return Scaffold(
-      appBar: AppBar(title: Text(tenant.name)),
+      appBar: AppBar(title: Text(tenant.user?.name ?? 'n/a')),
       body: BlocProvider(
         create: (context) =>
             TenantDetailBloc(getIt<PaymentRepository>(), tenant)

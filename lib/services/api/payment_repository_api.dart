@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:get_it/get_it.dart';
-import 'package:rental_payment/models.dart';
-import 'package:rental_payment/data/payment_repository.dart';
+import 'package:rental_payment/data/models/models.dart';
+import 'package:rental_payment/domain/repositories/payment_repository.dart';
 
 class PaymentRepositoryApiMock implements PaymentRepository {
   final GetIt getIt = GetIt.instance;

@@ -1,6 +1,6 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:rental_payment/models.dart';
-import 'package:rental_payment/data/property_repository.dart';
+import 'package:rental_payment/data/models/models.dart';
+import 'package:rental_payment/domain/repositories/property_repository.dart';
 
 class PropertyRepositorySqlite implements PropertyRepository {
   late Database db;

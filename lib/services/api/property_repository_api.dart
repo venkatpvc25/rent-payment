@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:get_it/get_it.dart';
-import 'package:rental_payment/models.dart';
-import 'package:rental_payment/data/property_repository.dart';
+import 'package:rental_payment/data/models/models.dart';
+import 'package:rental_payment/domain/repositories/property_repository.dart';
 import 'package:rental_payment/services/db/sqlite/property_repository_sqlite.dart';
 
 class PropertyRepositoryApiMock implements PropertyRepository {

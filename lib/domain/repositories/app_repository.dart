@@ -1,6 +1,6 @@
-import 'package:rental_payment/data/payment_repository.dart';
-import 'package:rental_payment/data/property_repository.dart';
-import 'package:rental_payment/data/tenant_repository.dart';
+import 'package:rental_payment/domain/repositories/payment_repository.dart';
+import 'package:rental_payment/domain/repositories/property_repository.dart';
+import 'package:rental_payment/domain/repositories/tenant_repository.dart';
 
 class AppRepository {
   final PropertyRepository properties;

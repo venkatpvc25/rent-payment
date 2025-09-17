@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get_it/get_it.dart';
-import 'package:rental_payment/data/payment_repository.dart';
-import 'package:rental_payment/data/tenant_repository.dart';
+import 'package:rental_payment/domain/repositories/payment_repository.dart';
+import 'package:rental_payment/domain/repositories/tenant_repository.dart';
 import 'package:rental_payment/screens/payment/tab/bloc.dart';
 import 'package:rental_payment/screens/payment/tab/event.dart';
 import 'package:rental_payment/screens/payment/tab/state.dart';
-import 'package:rental_payment/services/mock_db.dart';
 
 class PaymentsTab extends StatelessWidget {
   const PaymentsTab({super.key});
@@ -41,7 +40,7 @@ class PaymentsTab extends StatelessWidget {
                       margin: EdgeInsets.all(8),
                       child: ListTile(
                         title: Text(
-                          '${tenant?.name ?? 'Unknown'} — ₹${p.amount.toStringAsFixed(0)}',
+                          '${tenant?.user?.name ?? 'Unknown'} — ₹${p.amount.toStringAsFixed(0)}',
                         ),
                         subtitle: Text(
                           'Due: ${p.dueDate.toLocal().toString().split(' ')[0]}',

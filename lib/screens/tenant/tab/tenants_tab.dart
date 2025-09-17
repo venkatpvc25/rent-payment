@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get_it/get_it.dart';
-import 'package:rental_payment/data/tenant_repository.dart';
+import 'package:rental_payment/domain/repositories/tenant_repository.dart';
 import 'package:rental_payment/screens/tenant/tab/bloc.dart';
 import 'package:rental_payment/screens/tenant/tab/event.dart';
 import 'package:rental_payment/screens/tenant/tab/state.dart';
@@ -29,8 +29,8 @@ class TenantsTab extends StatelessWidget {
                 return Card(
                   margin: EdgeInsets.all(8),
                   child: ListTile(
-                    title: Text(t.name),
-                    subtitle: Text(t.phone),
+                    title: Text(t.user?.name ?? 'n/a'),
+                    subtitle: Text(t.user?.phone ?? 'n/a'),
                     trailing: Icon(Icons.chevron_right),
                     onTap: () {
                       Navigator.of(context).push(

@@ -1,4 +1,4 @@
-import '../models.dart';
+import '../data/models/models.dart';
 
 class MockDB {
   static final List<Property> properties = [
@@ -9,14 +9,12 @@ class MockDB {
   static final List<Tenant> tenants = [
     Tenant(
       id: 't1',
-      name: 'Alice Johnson',
       phone: '+91 90000 00001',
       email: 'alice@example.com',
       propertyId: 'p1',
     ),
     Tenant(
       id: 't2',
-      name: 'Bob Kumar',
       phone: '+91 90000 00002',
       email: 'bob@example.com',
       propertyId: 'p2',

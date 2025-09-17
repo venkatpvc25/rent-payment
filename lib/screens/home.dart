@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
 import 'package:rental_payment/screens/payment/tab/widget.dart';
 import 'package:rental_payment/screens/tenant/tab/tenants_tab.dart';
-import '../models.dart';
+import '../data/models/models.dart';
 import '../services/mock_db.dart';
 
 final getIt = GetIt.I;

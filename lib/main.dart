@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:rental_payment/theme.dart';
-import 'di/service_locator.dart';
+import 'package:rental_payment/core/theme/theme.dart';
+import 'core/di/service_locator.dart';
 import 'screens/home.dart';
 
 const DataSource appDataSource = DataSource.sqlite;
